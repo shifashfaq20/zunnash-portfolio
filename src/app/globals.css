@@ -1,4 +1,4 @@
-@tailwind base;
+/* @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -24,4 +24,194 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+} */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Poppins:wght@100;200;300;400;500;600;700;800&family=Dancing+Script:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pastel-pink: #F8C8DC;
+  --pastel-lavender: #D5B9F5;
+  --pastel-peach: #FFDAB9;
+  --pastel-mint: #B5EAD7;
+  --pastel-blue: #B5D8F7;
+  --pastel-cream: #FFF8F0;
+  --pastel-rose: #F2C1D1;
+  --pastel-mauve: #C9A9D8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #2D2D3A;
+  background-color: #FFF8F0;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #F8C8DC, #D5B9F5);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #E8A0BF, #B68FE8);
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(213, 185, 245, 0.4);
+  color: #2D2D3A;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-pastel-rose-dark via-pastel-lavender-dark to-pastel-pink-dark;
+  }
+
+  .text-gradient-warm {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-pastel-coral via-pastel-pink-dark to-pastel-rose-dark;
+  }
+
+  .glass {
+    @apply bg-white/40 backdrop-blur-xl border border-white/50;
+  }
+
+  .glass-dark {
+    @apply bg-white/20 backdrop-blur-lg border border-white/30;
+  }
+
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-md border border-white/60 shadow-pastel;
+  }
+
+  .gradient-border {
+    position: relative;
+    background: white;
+    border-radius: 1rem;
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, #F8C8DC, #D5B9F5, #B5D8F7);
+    z-index: -1;
+  }
+
+  .hover-lift {
+    @apply transition-all duration-500 ease-out;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-2 shadow-pastel-lg;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Animated gradient background */
+.animated-gradient {
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite;
+}
+
+/* Blob shapes */
+.blob-shape {
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+/* Flower decorative element */
+.flower-decoration::before {
+  content: '✿';
+  position: absolute;
+  font-size: 1.2rem;
+  color: rgba(248, 200, 220, 0.6);
+}
+
+/* Smooth page transitions */
+.page-transition {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Image hover effect */
+.img-hover-zoom {
+  overflow: hidden;
+}
+
+.img-hover-zoom img {
+  transition: transform 0.6s ease;
+}
+
+.img-hover-zoom:hover img {
+  transform: scale(1.08);
+}
+
+/* Decorative line */
+.decorative-line {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #F8C8DC, #D5B9F5, #B5D8F7);
+  border-radius: 2px;
+}
+
+/* Petal animation */
+@keyframes petalFall {
+  0% {
+    transform: translateY(-10%) rotate(0deg) translateX(0);
+    opacity: 1;
+  }
+  25% {
+    transform: translateY(25vh) rotate(90deg) translateX(30px);
+  }
+  50% {
+    transform: translateY(50vh) rotate(180deg) translateX(-20px);
+    opacity: 0.8;
+  }
+  75% {
+    transform: translateY(75vh) rotate(270deg) translateX(40px);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg) translateX(10px);
+    opacity: 0;
+  }
+}
+
+.petal {
+  animation: petalFall linear infinite;
 }
