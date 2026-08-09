@@ -163,6 +163,135 @@
 
 
 
+// 'use client';
+// import { motion } from 'framer-motion';
+// import { useInView } from 'react-intersection-observer';
+// import Image from 'next/image';
+// import { Camera, Palette, Package, Target, Users, PartyPopper, FileText, BarChart2, Film, Radio, Newspaper, GraduationCap } from 'lucide-react';
+// import SectionTitle from './SectionTitle';
+// import AnimatedCard from './AnimatedCard';
+
+// const brandsLed = [
+//   { name: 'Rangrasiya', role: 'Creative Head', period: '2025 – Present', desc: 'Leading creative direction, campaign shoots, exhibitions, and celebrity collaborations.', color: 'from-pastel-pink to-pastel-rose', bg: 'bg-pastel-pink-light/30', tags: ['Creative Direction', 'Shoot Planning', 'Events'] },
+//   { name: 'Faiza Faisal by Ittehad', role: 'Marketing & PR Specialist', period: '2023 – 2025', desc: 'Managing PR campaigns, brand shoots, exhibitions, and seasonal content strategy.', color: 'from-pastel-lavender to-pastel-mauve', bg: 'bg-pastel-lavender-light/30', tags: ['PR Campaigns', 'Brand Shoots', 'Exhibitions'] },
+//   { name: 'Khas Stores', role: 'Marketing & PR Officer', period: '2022 – 2023', desc: 'Strategic communications, influencer marketing, and event management.', color: 'from-pastel-blue to-pastel-mint', bg: 'bg-pastel-blue-light/30', tags: ['Communications', 'Influencer Marketing'] },
+// ];
+
+// const agencyClients = [
+//   { name: 'Asim Jofa', desc: 'Luxury fashion brand PR and social media strategy.', color: 'from-pastel-rose to-pastel-pink', bg: 'bg-pastel-rose/20', tags: ['Luxury Fashion', 'Social Media'] },
+//   { name: 'Hush Puppies', desc: 'International footwear brand PR campaign.', color: 'from-pastel-butter to-pastel-peach', bg: 'bg-pastel-butter/30', tags: ['International Brand'] },
+//   { name: 'Orior Cosmetics', desc: 'Beauty brand PR strategy and campaign management.', color: 'from-pastel-peach to-pastel-coral', bg: 'bg-pastel-peach-light/30', tags: ['Beauty PR', 'Campaigns'] },
+//   { name: 'Kinaari PK', desc: 'Brand narrative development and digital presence.', color: 'from-pastel-mint to-pastel-sage', bg: 'bg-pastel-mint-light/30', tags: ['Brand Narrative', 'Digital'] },
+//   { name: 'Eco Thread', desc: 'Sustainable fashion PR and conscious brand positioning.', color: 'from-pastel-sage to-pastel-mint', bg: 'bg-pastel-mint/20', tags: ['Sustainable Fashion'] },
+// ];
+
+// const results = [
+//   { brand: 'Khas Stores', title: 'Eid Festive Launch', metric: '2.1M+ organic impressions', detail: 'Across a 15-influencer campaign for the festive collection launch.' },
+//   { brand: 'Faiza Faisal', title: 'Summer Lawn 2023', metric: '18% sales growth · 30% engagement lift', detail: 'First-month performance following the Summer Lawn rollout.' },
+// ];
+
+// const services = [
+//   { Icon: Camera, name: 'Brand Shoots' },
+//   { Icon: Palette, name: 'Post Design' },
+//   { Icon: Package, name: 'Bundle Marketing' },
+//   { Icon: Target, name: 'Campaign Strategy' },
+//   { Icon: Users, name: 'Influencer Outreach' },
+//   { Icon: PartyPopper, name: 'Event Management' },
+//   { Icon: FileText, name: 'Content Creation' },
+//   { Icon: BarChart2, name: 'Analytics' },
+//   { Icon: Film, name: 'Video Content' },
+//   { Icon: Radio, name: 'Live Sessions' },
+//   { Icon: Newspaper, name: 'Press Relations' },
+//   { Icon: GraduationCap, name: 'Team Mentoring' },
+// ];
+
+// function BrandCard({ brand, i }: { brand: any; i: number }) {
+//   return (
+//     <AnimatedCard delay={i * 0.05}>
+//       <motion.div whileHover={{ scale: 1.03, y: -5 }} className={`p-6 rounded-2xl ${brand.bg} border border-white/60 backdrop-blur-sm hover:shadow-pastel-lg transition-all h-full flex flex-col`}>
+//         <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${brand.color} flex items-center justify-center mb-4`}>
+//           <span className="text-white font-serif font-bold text-xl">{brand.name[0]}</span>
+//         </div>
+//         <h3 className="font-serif text-lg font-bold text-text-primary mb-1">{brand.name}</h3>
+//         {brand.role && <p className="text-xs font-medium text-text-muted">{brand.role}</p>}
+//         {brand.period && <p className="text-[11px] text-text-light mb-3">{brand.period}</p>}
+//         {!brand.role && <div className="mb-3" />}
+//         <p className="text-xs text-text-muted leading-relaxed mb-4 flex-grow">{brand.desc}</p>
+//         <div className="flex flex-wrap gap-1.5">
+//           {brand.tags.map((tag: string) => (
+//             <span key={tag} className="px-2 py-0.5 rounded-full text-[10px] font-medium bg-white/60 text-text-muted">{tag}</span>
+//           ))}
+//         </div>
+//       </motion.div>
+//     </AnimatedCard>
+//   );
+// }
+
+// export default function BrandWork() {
+//   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.1 });
+
+//   return (
+//     <section id="brands" className="relative py-12 lg:py-16 overflow-hidden">
+//       <div className="absolute inset-0 bg-gradient-to-b from-pastel-cream via-pastel-pink-light/5 to-pastel-cream" />
+//       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+//         <SectionTitle subtitle="Portfolio" title="Brand Work" description="In-house creative leadership alongside agency-side client work — full transparency on scope for each." />
+
+//         <div ref={ref}>
+//           <h3 className="font-serif text-xl font-bold text-text-primary mb-5">Brands Led <span className="text-sm font-normal text-text-muted">— in-house creative & PR roles</span></h3>
+//           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-14">
+//             {brandsLed.map((brand, i) => <BrandCard key={brand.name} brand={brand} i={i} />)}
+//           </div>
+
+//           <h3 className="font-serif text-xl font-bold text-text-primary mb-5">Agency Clients <span className="text-sm font-normal text-text-muted">— via Websoftic Agency</span></h3>
+//           <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 mb-14">
+//             {agencyClients.map((brand, i) => <BrandCard key={brand.name} brand={brand} i={i} />)}
+//           </div>
+
+//           <div className="grid md:grid-cols-2 gap-5 mb-16">
+//             {results.map((r) => (
+//               <div key={r.title} className="p-6 rounded-2xl bg-white border border-pastel-pink/15 shadow-sm">
+//                 <p className="text-[10px] tracking-widest uppercase text-pastel-lavender-dark font-semibold mb-1">{r.brand}</p>
+//                 <h4 className="font-serif text-lg font-bold text-text-primary">{r.title}</h4>
+//                 <p className="text-sm font-semibold text-pastel-rose-dark mt-2">{r.metric}</p>
+//                 <p className="text-xs text-text-muted mt-1">{r.detail}</p>
+//               </div>
+//             ))}
+//           </div>
+
+//           <div className="grid lg:grid-cols-[1.7fr_0.9fr] gap-6 items-center">
+//             <AnimatedCard delay={0.2}>
+//               <div className="p-8 rounded-3xl bg-gradient-to-r from-pastel-pink-light/30 via-pastel-lavender-light/30 to-pastel-blue-light/30 border border-white/50 h-full">
+//                 <h3 className="font-serif text-2xl font-bold text-text-primary text-center mb-8">Services <span className="text-gradient">Delivered</span></h3>
+//                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+//                   {services.map((service, i) => (
+//                     <motion.div key={service.name} initial={{ opacity: 0, scale: 0.8 }} animate={inView ? { opacity: 1, scale: 1 } : {}} transition={{ delay: 0.4 + i * 0.04 }} className="text-center p-4 rounded-xl bg-white/70 hover:bg-white transition-all">
+//                       <service.Icon size={22} strokeWidth={1.5} className="mx-auto mb-2 text-pastel-rose-dark" />
+//                       <span className="text-[11px] font-medium text-text-muted">{service.name}</span>
+//                     </motion.div>
+//                   ))}
+//                 </div>
+//               </div>
+//             </AnimatedCard>
+
+//             <motion.div initial={{ opacity: 0, x: 20 }} animate={inView ? { opacity: 1, x: 0 } : {}} transition={{ delay: 0.5 }} className="flex flex-col items-center">
+//               <div className="relative w-[270px] h-[560px] bg-white rounded-[3rem] p-3 shadow-pastel-lg border-[5px] border-white">
+//                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-20 h-6 bg-black rounded-b-2xl z-20"></div>
+//                 <div className="w-full h-full bg-white rounded-[2.3rem] overflow-hidden relative border border-pastel-pink/10 pt-6">
+//                   <Image src="/mockups/instagram.jpg" alt="Instagram @conceptsbyzunnash" fill sizes="270px" className="object-cover" style={{ objectPosition: 'top center' }} />
+//                 </div>
+//               </div>
+//               <p className="text-xs font-semibold text-text-primary mt-3">@conceptsbyzunnash</p>
+//               <p className="text-[11px] text-text-muted">Instagram Preview</p>
+//             </motion.div>
+//           </div>
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
+
+
+
 'use client';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
@@ -171,13 +300,24 @@ import { Camera, Palette, Package, Target, Users, PartyPopper, FileText, BarChar
 import SectionTitle from './SectionTitle';
 import AnimatedCard from './AnimatedCard';
 
-const brandsLed = [
+/** Shared shape for brand cards (both in‑house and agency) */
+interface BrandCardItem {
+  name: string;
+  role?: string;
+  period?: string;
+  desc: string;
+  color: string;
+  bg: string;
+  tags: string[];
+}
+
+const brandsLed: BrandCardItem[] = [
   { name: 'Rangrasiya', role: 'Creative Head', period: '2025 – Present', desc: 'Leading creative direction, campaign shoots, exhibitions, and celebrity collaborations.', color: 'from-pastel-pink to-pastel-rose', bg: 'bg-pastel-pink-light/30', tags: ['Creative Direction', 'Shoot Planning', 'Events'] },
   { name: 'Faiza Faisal by Ittehad', role: 'Marketing & PR Specialist', period: '2023 – 2025', desc: 'Managing PR campaigns, brand shoots, exhibitions, and seasonal content strategy.', color: 'from-pastel-lavender to-pastel-mauve', bg: 'bg-pastel-lavender-light/30', tags: ['PR Campaigns', 'Brand Shoots', 'Exhibitions'] },
   { name: 'Khas Stores', role: 'Marketing & PR Officer', period: '2022 – 2023', desc: 'Strategic communications, influencer marketing, and event management.', color: 'from-pastel-blue to-pastel-mint', bg: 'bg-pastel-blue-light/30', tags: ['Communications', 'Influencer Marketing'] },
 ];
 
-const agencyClients = [
+const agencyClients: BrandCardItem[] = [
   { name: 'Asim Jofa', desc: 'Luxury fashion brand PR and social media strategy.', color: 'from-pastel-rose to-pastel-pink', bg: 'bg-pastel-rose/20', tags: ['Luxury Fashion', 'Social Media'] },
   { name: 'Hush Puppies', desc: 'International footwear brand PR campaign.', color: 'from-pastel-butter to-pastel-peach', bg: 'bg-pastel-butter/30', tags: ['International Brand'] },
   { name: 'Orior Cosmetics', desc: 'Beauty brand PR strategy and campaign management.', color: 'from-pastel-peach to-pastel-coral', bg: 'bg-pastel-peach-light/30', tags: ['Beauty PR', 'Campaigns'] },
@@ -205,7 +345,7 @@ const services = [
   { Icon: GraduationCap, name: 'Team Mentoring' },
 ];
 
-function BrandCard({ brand, i }: { brand: any; i: number }) {
+function BrandCard({ brand, i }: { brand: BrandCardItem; i: number }) {
   return (
     <AnimatedCard delay={i * 0.05}>
       <motion.div whileHover={{ scale: 1.03, y: -5 }} className={`p-6 rounded-2xl ${brand.bg} border border-white/60 backdrop-blur-sm hover:shadow-pastel-lg transition-all h-full flex flex-col`}>
@@ -218,7 +358,7 @@ function BrandCard({ brand, i }: { brand: any; i: number }) {
         {!brand.role && <div className="mb-3" />}
         <p className="text-xs text-text-muted leading-relaxed mb-4 flex-grow">{brand.desc}</p>
         <div className="flex flex-wrap gap-1.5">
-          {brand.tags.map((tag: string) => (
+          {brand.tags.map((tag) => (
             <span key={tag} className="px-2 py-0.5 rounded-full text-[10px] font-medium bg-white/60 text-text-muted">{tag}</span>
           ))}
         </div>
