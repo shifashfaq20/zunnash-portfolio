@@ -143,7 +143,7 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="text-center lg:text-left">
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }} className="inline-block px-5 py-2 rounded-full bg-white/50 backdrop-blur-sm border border-pastel-pink/30 text-xs font-semibold tracking-[0.3em] uppercase text-text-secondary mb-6">
-              Creative Head · Fashion & Brand
+              Creative Marketing Head · Fashion & Brand
             </motion.div>
 
             <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} className="font-serif text-6xl sm:text-7xl lg:text-8xl font-bold text-text-primary leading-[0.9] mb-4">

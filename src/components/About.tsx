@@ -159,7 +159,7 @@ export default function About() {
           <AnimatedCard direction="right">
             <div className="space-y-6">
               <div className="inline-block px-4 py-1.5 rounded-full bg-pastel-lavender-light/60 text-xs font-semibold tracking-widest uppercase text-pastel-lavender-dark">
-                Creative Head
+                Creative Marketing Head
               </div>
               <p className="text-lg text-text-secondary leading-relaxed">
                 Creative Head specialising in womenswear, with seven years directing campaigns for leading Pakistani apparel brands. Own the full creative pipeline — concept, casting, styling, shoot direction and post-production.
