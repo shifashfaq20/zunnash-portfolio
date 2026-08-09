@@ -49,7 +49,7 @@
 //           {/* LEFT: Name & Text */}
 //           <div className="text-center lg:text-left">
 //             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }} className="inline-block px-5 py-2 rounded-full bg-white/50 backdrop-blur-sm border border-pastel-pink/30 text-xs font-semibold tracking-[0.3em] uppercase text-text-secondary mb-6">
-//               ✿ Creative Head & PR Manager ✿
+//               ✿ Creative Marketing Head & PR Manager ✿
 //             </motion.div>
 
 //             <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} className="font-serif text-6xl sm:text-7xl lg:text-8xl font-bold text-text-primary leading-[0.9] mb-4">
@@ -77,7 +77,7 @@
 //               {/* Picture frame */}
 //               <div className="relative w-[320px] h-[420px] lg:w-[420px] lg:h-[520px] rounded-[2rem] overflow-hidden bg-white p-3 shadow-pastel-lg">
 //                 <div className="relative w-full h-full rounded-[1.5rem] overflow-hidden">
-//                   <Image src="/profile/profile-3.jpg" alt="Zunnash Ashfaq - Creative Head" fill className="object-cover" priority />
+//                   <Image src="/profile/profile-3.jpg" alt="Zunnash Ashfaq - Creative Marketing Head" fill className="object-cover" priority />
 //                 </div>
 //               </div>
 //               {/* Floating badge */}
@@ -176,7 +176,7 @@ export default function Hero() {
               <div className="absolute -inset-6 bg-gradient-to-br from-pastel-pink/30 via-pastel-lavender/20 to-pastel-blue/30 rounded-[2.5rem] blur-2xl" />
               <div className="relative w-[320px] h-[420px] lg:w-[420px] lg:h-[520px] rounded-[2rem] overflow-hidden bg-white p-3 shadow-pastel-lg">
                 <div className="relative w-full h-full rounded-[1.5rem] overflow-hidden">
-                  <Image src="/profile/profile-3.jpg" alt="Zunnash Ashfaq - Creative Head" fill className="object-cover" priority />
+                  <Image src="/profile/profile-3.jpg" alt="Zunnash Ashfaq - Creative Marketing Head" fill className="object-cover" priority />
                 </div>
               </div>
               <div className="absolute -bottom-4 -left-4 lg:-left-6 bg-white px-5 py-3 rounded-2xl shadow-lg border border-pastel-pink/10">

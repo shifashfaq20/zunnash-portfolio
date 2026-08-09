@@ -71,7 +71,7 @@
 //                 Creative and Marketing Head
 //               </div>
 //               <p className="text-lg text-text-secondary leading-relaxed">
-//                 Creative Head specialising in womenswear, with seven years directing campaigns for leading Pakistani apparel brands. Own the full creative pipeline — concept, casting, styling, shoot direction and post-production.
+//                 Creative Marketing Head specialising in womenswear, with seven years directing campaigns for leading Pakistani apparel brands. Own the full creative pipeline — concept, casting, styling, shoot direction and post-production.
 //               </p>
 //               <p className="text-base text-text-muted leading-relaxed">
 //                 Lead PR and media relations end to end, from launch coverage and press events to crisis communication. Recent collaborations include{' '}
@@ -137,7 +137,7 @@ export default function About() {
                 </div>
                 <div className="absolute -bottom-4 left-6 lg:left-8 bg-white px-5 py-3 rounded-2xl shadow-lg border border-pastel-pink/10">
                   <h3 className="font-serif font-bold text-text-primary leading-none">Zunnash Ashfaq</h3>
-                  <p className="text-[10px] tracking-widest uppercase text-text-muted">Creative Head</p>
+                  <p className="text-[10px] tracking-widest uppercase text-text-muted">Creative Marketing Head</p>
                 </div>
               </div>
 
@@ -162,7 +162,7 @@ export default function About() {
                 Creative Marketing Head
               </div>
               <p className="text-lg text-text-secondary leading-relaxed">
-                Creative Head specialising in womenswear, with seven years directing campaigns for leading Pakistani apparel brands. Own the full creative pipeline — concept, casting, styling, shoot direction and post-production.
+                Creative Marketing Head specialising in womenswear, with seven years directing campaigns for leading Pakistani apparel brands. Own the full creative pipeline — concept, casting, styling, shoot direction and post-production.
               </p>
               <p className="text-base text-text-muted leading-relaxed">
                 Lead PR and media relations end to end, from launch coverage and press events to crisis communication. Recent collaborations include{' '}
