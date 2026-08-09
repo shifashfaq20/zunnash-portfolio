@@ -448,7 +448,7 @@ export default function Footer() {
 
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-xs text-text-light">
-              © {new Date().getFullYear()} Zunnash Ashfaq. All rights reserved.
+              © {new Date().getFullYear()} Shifa Ashfaq. All rights reserved.
             </p>
             <p className="text-xs text-text-light">Creative Head · Fashion & Brand</p>
           </div>
