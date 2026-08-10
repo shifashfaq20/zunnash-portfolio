@@ -83,6 +83,8 @@
 // }
 
 
+
+//CelebrityWork.tsx 
 'use client';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -92,12 +94,12 @@ import SectionTitle from './SectionTitle';
 import AnimatedCard from './AnimatedCard';
 
 const celebrityShoots = [
-  { src: '/celebrity-work/celeb-4.jpg', name: 'Hania Aamir', campaign: 'Rangrasiya · Eid Collection', role: 'Directed Campaign Shoot' },
-  { src: '/celebrity-work/celeb-1.jpg', name: 'Yumna Zaidi', campaign: 'Rangrasiya · Florence Summer', role: 'Creative Direction & Styling' },
-  { src: '/celebrity-work/celeb-2.jpg', name: 'Dananeer Mobeen', campaign: 'Rangrasiya · Summer Casuals', role: 'Concept & Shoot Direction' },
-  { src: '/celebrity-work/celeb-3.jpg', name: 'Hina Afridi', campaign: 'Rangrasiya · Wedding Formals', role: 'Bridal Campaign Direction' },
-  { src: '/celebrity-work/celeb-5.jpg', name: 'Ahsan Khan', campaign: 'Khas Stores · Eid Festive Launch', role: 'On-Set Direction' },
-  { src: '/celebrity-work/celeb-6.jpg', name: 'KenDoll', campaign: 'Rangrasiya · Premium Summer', role: 'PR & Shoot Management' },
+  { src: '/celebrity-work/celeb-4.jpg', name: 'Hania Aamir', campaign: '· Eid Collection', role: 'Directed Campaign Shoot' },
+  { src: '/celebrity-work/celeb-1.jpg', name: 'Yumna Zaidi', campaign: '· Florence Summer', role: 'Creative Direction & Styling' },
+  { src: '/celebrity-work/celeb-2.jpg', name: 'Dananeer Mobeen', campaign: '· Summer Casuals', role: 'Concept & Shoot Direction' },
+  { src: '/celebrity-work/celeb-3.jpg', name: 'Hina Afridi', campaign: '· Wedding Formals', role: 'Bridal Campaign Direction' },
+  { src: '/celebrity-work/celeb-5.jpg', name: 'Ahsan Khan', campaign: '· Eid Festive Launch', role: 'On-Set Direction' },
+  { src: '/celebrity-work/celeb-6.jpg', name: 'KenDoll', campaign: '· Premium Summer', role: 'PR & Shoot Management' },
 ];
 
 export default function CelebrityWork() {

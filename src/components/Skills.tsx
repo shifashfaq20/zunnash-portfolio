@@ -132,6 +132,85 @@
 
 
 
+// 'use client';
+
+// import { motion } from 'framer-motion';
+// import { useInView } from 'react-intersection-observer';
+// import { Crown, MessageCircle, Users, Lightbulb, Puzzle, Clock } from 'lucide-react';
+// import SectionTitle from './SectionTitle';
+// import AnimatedCard from './AnimatedCard';
+// import { LINKS } from '@/lib/links';
+
+// const capabilities = [
+//   'Creative Direction & Concept Development',
+//   'PR Strategy & Media Relations',
+//   'Influencer Marketing & Talent Management',
+//   'Campaign Planning & Execution',
+//   'Brand Strategy & Positioning',
+//   'Event & Exhibition Direction',
+//   'Crisis Communication',
+//   'Team Leadership & Mentoring',
+// ];
+
+// const softSkills = [
+//   { name: 'Leadership', Icon: Crown },
+//   { name: 'Communication', Icon: MessageCircle },
+//   { name: 'Team Building', Icon: Users },
+//   { name: 'Creative Thinking', Icon: Lightbulb },
+//   { name: 'Problem Solving', Icon: Puzzle },
+//   { name: 'Time Management', Icon: Clock },
+// ];
+
+// export default function Skills() {
+//   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.2 });
+
+//   return (
+//     <section id="skills" className="relative py-12 lg:py-16 overflow-hidden">
+//       <div className="absolute inset-0 bg-gradient-to-b from-pastel-cream via-white to-pastel-cream" />
+//       <div className="absolute top-1/2 right-0 w-72 h-72 bg-pastel-lavender/10 rounded-full blur-3xl" />
+
+//       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+//         <SectionTitle
+//           subtitle="Expertise"
+//           title="Capabilities"
+//           description="Creative direction and PR strategy across fashion, beauty, and lifestyle — full process breakdowns are on Behance."
+//         />
+
+//         <div ref={ref} className="grid lg:grid-cols-2 gap-16">
+//           <AnimatedCard direction="left">
+//             <h3 className="font-serif text-2xl font-bold text-text-primary mb-8">Core Capabilities</h3>
+//             <div className="space-y-3">
+//               {capabilities.map((cap, i) => (
+//                 <motion.div key={cap} initial={{ opacity: 0, x: -20 }} animate={inView ? { opacity: 1, x: 0 } : {}} transition={{ delay: i * 0.06 }} className="flex items-center gap-3 py-3 border-b border-pastel-pink/10">
+//                   <span className="w-1.5 h-1.5 rounded-full bg-pastel-rose-dark shrink-0" />
+//                   <span className="text-sm text-text-secondary">{cap}</span>
+//                 </motion.div>
+//               ))}
+//             </div>
+//             <a href={LINKS.behance} target="_blank" rel="noopener noreferrer" className="inline-block mt-6 text-sm font-medium text-pastel-rose-dark underline underline-offset-4">
+//               See full process breakdowns on Behance →
+//             </a>
+//           </AnimatedCard>
+
+//           <AnimatedCard direction="right">
+//             <h3 className="font-serif text-2xl font-bold text-text-primary mb-8">Working Style</h3>
+//             <div className="grid grid-cols-2 gap-4">
+//               {softSkills.map((skill, i) => (
+//                 <motion.div key={skill.name} initial={{ opacity: 0, scale: 0.9 }} animate={inView ? { opacity: 1, scale: 1 } : {}} transition={{ delay: 0.2 + i * 0.08 }} className="p-5 glass-card rounded-2xl text-center">
+//                   <skill.Icon size={22} strokeWidth={1.5} className="mx-auto mb-3 text-pastel-lavender-dark" />
+//                   <span className="font-medium text-sm text-text-secondary">{skill.name}</span>
+//                 </motion.div>
+//               ))}
+//             </div>
+//           </AnimatedCard>
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
+
+
+//Skills.tsx 
 'use client';
 
 import { motion } from 'framer-motion';

@@ -1,7 +1,7 @@
 
 
 
-
+// page.tsx
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Passion from '@/components/Passion';
