@@ -230,8 +230,8 @@ export default function About() {
 
               <div className="grid grid-cols-3 gap-3 mt-10">
                 {[
-                  { num: '7+', label: 'Years Exp.' },
-                  { num: '15+', label: 'Partners' },
+                  { num: '6+', label: 'Years Exp.' },
+                  { num: '40+', label: 'Partners' },
                   { num: '50+', label: 'Celebrity Campaigns' },
                 ].map((stat) => (
                   <div key={stat.label} className="text-center p-3 glass-card rounded-xl">
