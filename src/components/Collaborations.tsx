@@ -135,8 +135,8 @@ import AnimatedCard from './AnimatedCard';
 
 const influencers = [
   'Kainat Faisal', 'Ken Doll', 'Esra', 'Laraib Rahim', 'Jannat Mirza', 'Laraib Khalid',
-  'Nawal Saeed', 'Shanzaay Sheikh', 'Roomi Bajwa', 'Ayesha Kashif', 'Aleezeh Rahim',
-  'Kompal Iqbal', 'Zarnab Fatima', 'Dua Amjad', 'Areesha Sultan',
+  'Nawal Saeed', 'Shanzaay Sheikh', 'Hira Bleeh', 'Alishbah Anjum', 'Mahnoor',
+  'Komal Iqbal', 'Zarnab Fatima', 'Dua Amjad', 'Abeer Asad',
 ];
 
 const collabTypes = [
