@@ -232,7 +232,7 @@ export default function About() {
                 {[
                   { num: '7+', label: 'Years Exp.' },
                   { num: '15+', label: 'Partners' },
-                  { num: '6', label: 'Celebrity Campaigns' },
+                  { num: '50+', label: 'Celebrity Campaigns' },
                 ].map((stat) => (
                   <div key={stat.label} className="text-center p-3 glass-card rounded-xl">
                     <div className="font-serif text-xl font-bold text-gradient">{stat.num}</div>
